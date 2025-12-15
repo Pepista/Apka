@@ -1,0 +1,14 @@
+Z:\VS)\Apka\Apka\bin\Debug\net8.0\Apka.exe
+Z:\VS)\Apka\Apka\bin\Debug\net8.0\Apka.deps.json
+Z:\VS)\Apka\Apka\bin\Debug\net8.0\Apka.runtimeconfig.json
+Z:\VS)\Apka\Apka\bin\Debug\net8.0\Apka.dll
+Z:\VS)\Apka\Apka\bin\Debug\net8.0\Apka.pdb
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.GeneratedMSBuildEditorConfig.editorconfig
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.AssemblyInfoInputs.cache
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.AssemblyInfo.cs
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.csproj.CoreCompileInputs.cache
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.dll
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\refint\Apka.dll
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.pdb
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\Apka.genruntimeconfig.cache
+Z:\VS)\Apka\Apka\obj\Debug\net8.0\ref\Apka.dll
